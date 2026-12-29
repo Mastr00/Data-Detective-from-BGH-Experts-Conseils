@@ -1,8 +1,8 @@
 # Data Detective
 
-Défi de BGH Experts & Conseils pour la Nuit de l’Info 2026. Data Detective explique le compteur d’archives de [MÉMORIA](https://github.com/maxime-santarelli/Defi-de-la-Nuit-de-l-info-2026), simule une incohérence et conserve le choix motivé du visiteur.
+Défi de BGH Experts & Conseils pour la Nuit de l’Info 2026. Data Detective explique le compteur d’archives de [MÉMORIA](https://github.com/Mastr00/Defi-de-la-Nuit-de-l-info-2026), simule une incohérence et conserve le choix motivé du visiteur.
 
-- [Ouvrir Data Detective seul](https://mastr00.github.io/nuit-info-2026-pages/data-detective/)
+- [Ouvrir Data Detective seul](https://mastr00.github.io/Data-Detective-from-BGH-Experts-Conseils/)
 - [Ouvrir les archives de MÉMORIA](https://maxime-santarelli.github.io/Defi-de-la-Nuit-de-l-info-2026/memoria/#chronologie)
 
 ## Rejouer le cas depuis le musée
@@ -57,7 +57,7 @@ Ouvrir [Data Detective en local](http://127.0.0.1:8080/detective/). Le journal e
 | Fonction hébergée et schéma du journal | [data-detective/hosted](data-detective/hosted) |
 | Fichiers statiques publics inclus dans la distribution | [public_files.py](data-detective/public_files.py) |
 
-Ce dépôt contient la source du module. Pour mettre à jour le musée après une modification, suivre les [commandes de synchronisation](https://github.com/maxime-santarelli/Defi-de-la-Nuit-de-l-info-2026#maintenance).
+Ce dépôt contient la source du module. Pour mettre à jour le musée après une modification, suivre les [commandes de synchronisation](https://github.com/Mastr00/Defi-de-la-Nuit-de-l-info-2026#maintenance).
 
 ## Construire la version Pages
 
